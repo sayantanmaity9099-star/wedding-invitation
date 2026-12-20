@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sanchari &amp; Mayukh – Wedding Invitation</title>
+<meta name="claude:search" content="A digital Bengali wedding invitation card for Sanchari and Mayukh, wedding on 29 January 2027 at Swayambar, Baruipur. Shows the invocation, hosts, date, a live countdown, venue with map link and contact numbers. Deep maroon and gold, with floral and alpana-style ornaments. Also called an e-card or e-invite.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<main>
+<section class="hero">
+  <svg class="orn" viewBox="0 0 300 60" fill="none" stroke="#e3b95b" stroke-width="1.2" aria-hidden="true"><path d="M10 30h110M180 30h110"/><circle cx="150" cy="30" r="9"/><circle cx="150" cy="30" r="3" fill="#e3b95b"/><path d="M150 21c-8-14-22-14-26-6M150 39c-8 14-22 14-26 6M150 21c8-14 22-14 26-6M150 39c8 14 22 14 26 6"/></svg>
+  <p class="om disp gold reveal">Sri Sri Prajapataye Namah</p>
+  <p class="sub">Together with their families, invite you to the wedding of</p>
+  <h1 class="names script gold" style="font-weight:400">Sanchari</h1>
+  <div class="amp disp">with</div>
+  <h1 class="names script gold" style="font-weight:400;margin-top:0">Mayukh</h1>
+  <p class="date disp gold" style="font-size:1.3rem;margin-top:1rem">29 January 2027</p>
+  <button class="btn" id="open" type="button">Open invitation</button>
+</section>
+
+<div class="overlay" id="invite" hidden role="dialog" aria-modal="true" aria-label="Wedding invitation details">
+<button class="close" id="close" type="button" aria-label="Close invitation">&times;</button>
+<section id="details">
+  <div class="frame">
+    <h2 class="disp gold">With Blessings</h2>
+    <p class="host">Mr. Tarun Kanti Singha Ray<br>&amp; Mrs. Nilima Singha Ray</p>
+    <p class="wide">cordially request the honour of your gracious presence and blessings on the auspicious occasion of the Wedding Ceremony of their only daughter</p>
+    <p class="script gold" style="font-size:clamp(3rem,13vw,4.2rem);line-height:1.35;max-width:none">Sanchari</p>
+    <p class="disp" style="letter-spacing:.3em;color:var(--gold2)">with</p>
+    <p class="script gold" style="font-size:clamp(3rem,13vw,4.2rem);line-height:1.35;max-width:none">Mayukh</p>
+    <p class="wide" style="font-style:italic">only son of Mr. Manas Halder &amp; Mrs. Kakali Halder<br>of Jagaddal, Rajpur, South 24 Parganas</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="disp gold">The Auspicious Day</h2>
+  <p class="date disp gold">29 January<br>2027</p>
+  <p class="script" style="font-size:2.6rem;line-height:1.4;color:var(--gold2)">Friday</p>
+  <div class="count" id="count" aria-live="off">
+    <div><b id="d">--</b><span>days</span></div>
+    <div><b id="h">--</b><span>hours</span></div>
+    <div><b id="m">--</b><span>minutes</span></div>
+    <div><b id="s">--</b><span>seconds</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="frame">
+    <h2 class="disp gold">The Venue</h2>
+    <p class="venue script gold">“Swayambar”</p>
+    <p class="wide">Baruipur, Kulpi Road<br>(Opp. Rabindra Bhaban)<br>Kolkata – 700144</p>
+    <a class="btn" href="https://maps.app.goo.gl/HZH847pXkk2aVAQ49?g_st=ic" target="_blank" rel="noopener">View on Google Maps</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="disp gold">For Any Query</h2>
+  <p>Please call us on</p>
+  <a class="btn ghost" href="tel:+918240166274">8240166274</a>
+  <a class="btn ghost" href="tel:+918420462105">8420462105</a>
+  <p class="hint">Your presence is the greatest gift.</p>
+</section>
+<footer>
+  <svg class="orn" viewBox="0 0 300 60" fill="none" stroke="#e3b95b" stroke-width="1.2" aria-hidden="true"><path d="M10 30h110M180 30h110"/><circle cx="150" cy="30" r="9"/><circle cx="150" cy="30" r="3" fill="#e3b95b"/><path d="M150 21c-8-14-22-14-26-6M150 39c-8 14-22 14-26 6M150 21c8-14 22-14 26-6M150 39c8 14 22 14 26 6"/></svg>
+  <span class="script" style="font-size:2rem">Sanchari &amp; Mayukh</span>
+</footer>
+</div>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>
